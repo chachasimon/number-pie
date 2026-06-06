@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy & Terms - Number Pie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .policy-container {
+            max-width: 900px;
+            margin: 100px auto;
+            padding: 0 5%;
+        }
+        .policy-card {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            margin-bottom: 3rem;
+        }
+        .policy-card h2 {
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+            display: inline-block;
+        }
+        .policy-list {
+            list-style: none;
+        }
+        .policy-list li {
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+            position: relative;
+        }
+        .policy-list li::before {
+            content: "\f058";
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+        }
+        .back-home {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fas fa-pie-chart"></i>
+            <span>Number Pie</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+        </ul>
+    </nav>
+
+    <div class="policy-container">
+        <a href="index.html" class="back-home"><i class="fas fa-arrow-left"></i> Back to Home</a>
+
+        <div class="policy-card">
+            <h2>Privacy Policy</h2>
+            <ul class="policy-list">
+                <li>Number Pie does not collect, store, transmit, or share personal information.</li>
+                <li>The application operates entirely offline.</li>
+                <li>High scores are stored locally on the device only.</li>
+                <li>No account creation is required.</li>
+                <li>No personal data is collected.</li>
+            </ul>
+        </div>
+
+        <div id="terms" class="policy-card">
+            <h2>Terms & Conditions</h2>
+            <ul class="policy-list">
+                <li>By using Number Pie, users agree to use the application for educational and entertainment purposes.</li>
+                <li>The application is provided "as-is" without warranties of any kind.</li>
+                <li>Scores are stored locally on the user's device.</li>
+                <li>Users are responsible for maintaining their own application data.</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <div class="logo">
+            <i class="fas fa-pie-chart"></i>
+            <span>Number Pie</span>
+        </div>
+        <p style="margin-top: 1rem;">Quick Math. Quick Fun. Complete the Pie!</p>
+        <p class="copyright" style="margin-top: 2rem;">&copy; 2024 Number Pie. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
